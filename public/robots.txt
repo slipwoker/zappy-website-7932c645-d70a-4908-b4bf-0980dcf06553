@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oneinchart-7932c645.zappy5.app/sitemap.xml

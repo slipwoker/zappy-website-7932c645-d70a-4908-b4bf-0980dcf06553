@@ -1,0 +1,57 @@
+# OneInChart — Generative Engine Optimization Map
+
+> A פיננסים/מסחר/טכנולוגיה פינסית business.
+
+---
+
+## Pages
+
+### בית
+https://oneinchart-7932c645.zappy5.app
+גלה אינדיקטורים טכניים למסחר בבורסה מתקדמים המספקים תוצאות אמיתיות. צור קשר עוד היום לייעוץ חינם!
+
+### שירותים
+https://oneinchart-7932c645.zappy5.app/services
+שירותי אינדיקטורים טכניים למסחר בבורסה המותאמים לצרכים שלך. התקנה, הדרכה ותמיכה מקצועית 24/7.
+
+### אודות
+https://oneinchart-7932c645.zappy5.app/about
+למד על OneInChart והמחויבות שלנו לספק אינדיקטורים פיננסיים מתקדמים ושירות התקנה וליווי מעולה לסוחרים ברחבי העולם.
+
+### צור קשר
+https://oneinchart-7932c645.zappy5.app/contact
+צור קשר עם OneInChart לקבלת מידע על אינדיקטורים פיננסיים מתקדמים, שירות התקנה וליווי ותמיכה טכנית 24/7.
+
+## Legal & Policy
+
+### Privacy Policy
+https://oneinchart-7932c645.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://oneinchart-7932c645.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://oneinchart-7932c645.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About OneInChart
+OneInChart is a business in the פיננסים/מסחר/טכנולוגיה פינסית industry.
+
+## Target Audience
+קהל חוץ (בינלאומי)
+
+## Industry
+פיננסים/מסחר/טכנולוגיה פינסית
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://oneinchart-7932c645.zappy5.app/sitemap.xml
+- **Robots.txt**: https://oneinchart-7932c645.zappy5.app/robots.txt
